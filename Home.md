@@ -13,3 +13,10 @@
 * shaders
 * game dynamics
 * game interfaces
+
+### Proposed Shorts
+1. flappy bird?
+1. 
+
+### Proposed Labs
+1. side scroller?

@@ -1,4 +1,4 @@
-Dartmouth CS66 Game Development
+# Dartmouth CS66 Game Development
 
 ### Some Course Topics:
 
